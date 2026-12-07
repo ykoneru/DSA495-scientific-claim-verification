@@ -12,7 +12,9 @@ To get started, follow the setup below and use `run_project.py` to enter a claim
 
 ## Setup and data
 
-Run these commands from the main project folder. The project was tested with **Python 3.12.16 on macOS Apple Silicon**, using the CPU. The first downloads need internet access, but no API key is required. Other platforms have not been tested.
+The project was tested using **Python 3.12.16 on macOS Apple Silicon** and runs on the CPU. Internet access is required to initially download the dataset and model, but no API key is needed. Other platforms have not been tested.
+
+Run the following commands from the main project folder:
 
 ```bash
 python3.12 -m venv .project-venv
@@ -22,36 +24,69 @@ python scripts/download_assets.py
 python -m pytest -q
 ```
 
-The package versions are listed in [requirements.txt](requirements.txt). The download script gets the paper and claim files from the [official SciFact archive](https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz) in JSONL format. It checks file hashes and downloads the MiniLM version recorded in [asset_manifest.json](asset_manifest.json). If the source data change, the script stops instead of using a different dataset. Keep the original archive for recovery. [.gitignore](.gitignore) keeps downloaded files and environments out of Git, along with local caches.
+The required packages and their versions can be found in [requirements.txt](requirements.txt). The download script obtains the JSONL files from the [official SciFact archive](https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz) and downloads the version of MiniLM listed in [asset_manifest.json](asset_manifest.json). Additionally, the script checks file hashes to make sure the correct dataset is being used.
+
+The `.gitignore` file prevents downloaded data, models, virtual environments, and caches from being uploaded to GitHub.
 
 ## Methods
 
-Each of the **5,183 documents** contains a title and full abstract. The program keeps the original IDs and sentence order. It checks for empty text and duplicate IDs, along with invalid evidence references and overlapping IDs across splits. Extra whitespace is removed when preparing embedding chunks, but the scientific wording stays the same. [Dataset statistics](results/dataset_summary.json) show the split sizes and chunk counts.
+The dataset contains **5,183 research papers**, each containing a title and abstract. The program checks for duplicate IDs, empty titles and abstracts, invalid evidence references, and overlapping IDs between data splits. The original paper IDs and sentence order are preserved. Extra whitespace is removed when creating embedding chunks.
 
-**Keyword search:** `CountVectorizer` builds its vocabulary only from the paper text. It counts lowercase Unicode words using `(?u)\b\w+\b`, including single-character tokens. It does not remove stopwords or apply stemming. The count vectors are normalized and compared using cosine similarity.
+Additional information about the dataset can be found in [dataset_summary.json](results/dataset_summary.json).
 
-**Semantic search:** the program uses the pretrained `sentence-transformers/all-MiniLM-L6-v2` model without fine-tuning. It creates 384-dimensional embeddings. Since the model has an input limit, sentences are grouped into chunks of at most 256 tokens, including special tokens. Longer units are split by words, then by characters if needed. Each chunk embedding is normalized before the chunks are averaged equally. The average is normalized again, and claims go through the same process. CPU inference uses batch size 32 with four Torch threads. Seed 0 and deterministic operations help make the results repeatable.
+### Keyword search
 
-Both methods put higher cosine scores first. When scores are tied, the lower paper ID comes first. The two displayed sentences are chosen by semantic relevance, so they may differ from the sentences marked as evidence in SciFact. Human labels are added only after retrieval.
+Keyword search uses `CountVectorizer` to create a vocabulary from the research papers. The program converts words to lowercase and counts how often they appear using the pattern `(?u)\b\w+\b`. No stopwords are removed, and stemming is not used.
+
+The word-count vectors are normalized, and cosine similarity is used to determine how closely each paper relates to the claim.
+
+### Semantic search
+
+Semantic search uses the pretrained `sentence-transformers/all-MiniLM-L6-v2` model without fine-tuning. The model converts text into 384-dimensional embeddings.
+
+Since some abstracts exceed the model's input limit, the text is divided into chunks of at most 256 tokens, including special tokens. The embeddings for each chunk are normalized and averaged to create a single embedding for each paper. This embedding is then normalized again. Claims are processed using the same approach.
+
+The model runs on the CPU with a batch size of 32, four Torch threads, and a seed of 0. Deterministic operations are used to help reproduce the results.
+
+### Ranking
+
+Both methods rank papers based on cosine similarity, with higher scores appearing first. If two papers have the same score, the paper with the lower ID appears first.
+
+The two displayed sentences are selected based on semantic similarity and may differ from the sentences marked as evidence in SciFact. Evidence labels are only added after retrieval and do not influence the rankings.
 
 ## Evaluation and results
 
-Development used 505 training claims with evidence. Two training records with the same claim text as dev records were excluded; neither had evidence. The [code settings and assets](results/method_freeze.json) were frozen before final scoring and were not tuned afterward.
+During development, I used 505 training claims containing evidence. Two training records that shared the same claim text as records in the development split were excluded. Neither contained evidence.
 
-The final evaluation uses all **188 dev claims with evidence** and leaves out the **112 without evidence**. The annotations determine which claims can be evaluated and whether evidence papers were found. They do not affect retrieval.
+The original experiment's methods were finalized before the final evaluation. The current [experiment settings](results/method_freeze.json) record the reproduction of that experiment without additional tuning.
+
+The final evaluation uses **188 claims with evidence** from the SciFact development split. The remaining 112 claims were excluded because they did not have evidence annotations.
+
+The evidence annotations are used to evaluate whether the program found the correct papers, but they are not used during retrieval.
 
 | Method | Hit@1 | Hit@3 | Hit@5 | Recall@5 |
 |---|---:|---:|---:|---:|
 | Word-count keyword search | 38.83% | 48.94% | 56.38% | 54.83% |
 | MiniLM semantic search | 62.77% | 81.91% | 89.89% | 88.55% |
 
-[Hit@k](results/metrics.csv) shows how often an annotated evidence paper appears in the first k results. Recall@5 measures the fraction of evidence papers found for each claim, then averages those fractions.
+Hit@k measures how often at least one paper marked as evidence appears within the first k results. Recall@5 measures the fraction of evidence papers found within the first five results, averaged across all evaluated claims.
 
 ![Keyword and semantic retrieval results on 188 claims](results/retrieval_comparison.png)
 
-The Hit@5 difference is 33.51 percentage points, with a paired cluster-bootstrap 95% interval of 26.09–41.05. The settings are recorded in [uncertainty results](results/uncertainty.json). The [error analysis](results/error_analysis.md) uses the smallest claim ID in each of the four outcome categories. It separates what happened from possible reasons for it. [Saved examples](results/example_outputs.json) show the full output for three queries.
+Semantic search performed better than keyword search across all four metrics. The difference in Hit@5 was 33.51 percentage points, with a paired cluster-bootstrap 95% confidence interval of 26.09–41.05 percentage points.
+
+Additional results can be found in:
+
+- [Evaluation metrics](results/metrics.csv)
+- [Uncertainty analysis](results/uncertainty.json)
+- [Error analysis](results/error_analysis.md)
+- [Example outputs](results/example_outputs.json)
+
+The error analysis examines the claim with the lowest ID in each of the four outcome categories to better understand where each method succeeds or fails.
 
 ## Search and checks
+
+The following commands can be used to search for papers and verify the results:
 
 ```bash
 python run_project.py search --claim "Vitamin D supplementation reduces the risk of respiratory infections."
@@ -60,13 +95,15 @@ python -m pytest -q
 python scripts/verify_results.py
 ```
 
-These commands should produce **7 passing tests** and **10 passing verification groups**. The checks reproduce all 376 final rankings and check the metrics. They also check the figures and confirm that evidence labels stay separate from retrieval. Blank queries are rejected. If a keyword query has no words in the vocabulary, every score is zero and papers are ordered by ID.
+There are **7 tests and 10 verification groups** that should pass. These checks reproduce all 376 final rankings, verify the metrics and figures, and check that evidence labels do not influence retrieval.
 
-Search updates `dataset_summary.json`, while verification updates `verification.json`. Use a separate copy if you want to keep the original outputs unchanged.
+The program rejects empty queries. If a keyword query contains no words from the vocabulary, all similarity scores will be zero and the papers will be ranked by ID.
+
+Searching updates `dataset_summary.json`, while verification updates `verification.json`. Use a separate copy of the project to keep the original results unchanged.
 
 ## Reproduce
 
-After setup, run the following commands in a separate working copy. Make sure `results_original` does not already exist:
+After completing the setup, run the following commands in a separate copy of the project. Make sure a folder named `results_original` does not already exist.
 
 ```bash
 mv results results_original
@@ -80,29 +117,39 @@ python scripts/plot_results.py
 python scripts/verify_results.py
 ```
 
-Compare the new metrics and rankings with `results_original/`. Small floating-point differences may occur on another platform. Keep the frozen code unchanged. Evaluation stops if the recorded setup has changed or final metrics already exist. The plotting step recreates the final 300-DPI PNG and SVG. Verification needs both formats and `figure_values.csv`.
+The new metrics and rankings can then be compared with the original results in `results_original/`. Small numerical differences may occur on other platforms.
+
+The evaluation will stop if the frozen settings have changed or final metrics already exist. The plotting script generates the PNG and SVG figures, which are checked alongside `figure_values.csv` during verification.
+
+The original experiment was completed on November 28, 2026, and was later reproduced after code cleanup without changing the retrieval methods or results. The original records are retained privately.
 
 ## Project map
 
-| Path | Role |
+| Path | Purpose |
 |---|---|
-| `run_project.py` | Entry point |
-| `scisearch/` | `data.py`: preparation; `retrieval.py`: search; `evaluation.py`: scoring; `reporting.py`: reports |
-| `scripts/` | Download assets; plot results; verify outputs |
-| `tests/` | Implementation tests |
-| `results/` | Saved experiments and provenance; examples and error analysis |
-| `requirements.txt`, `asset_manifest.json` | Environment and asset versions |
+| `run_project.py` | Main entry point |
+| `scisearch/data.py` | Data preparation and validation |
+| `scisearch/retrieval.py` | Keyword and semantic search |
+| `scisearch/evaluation.py` | Evaluation metrics and analysis |
+| `scisearch/reporting.py` | Generates reports and examples |
+| `scripts/` | Downloads assets, creates figures, and verifies results |
+| `tests/` | Tests the implementation |
+| `results/` | Contains saved results, figures, error analysis, and experiment records |
+| `requirements.txt` | Required packages and versions |
+| `asset_manifest.json` | Dataset and model versions |
 
 ## Sources and limitations
 
-SciFact includes both the papers to search and annotations identifying evidence for claims. This lets me compare the program's results with papers already marked as evidence.
+I chose SciFact because it contains both research papers and annotations identifying which papers contain evidence for a claim. This allows me to compare the papers retrieved by each method with papers already marked as evidence.
 
-[SciFact](https://github.com/allenai/scifact) is described by [Wadden et al. (2020)](https://aclanthology.org/2020.emnlp-main.609/). Its [schema](https://github.com/allenai/scifact/blob/master/doc/data.md) explains the files, and its [license](https://github.com/allenai/scifact/blob/master/LICENSE.md) covers their use. Claims and annotations use CC BY 4.0. The S2ORC abstracts use ODC-By 1.0. Saved excerpts include the original paper IDs and titles.
+[SciFact](https://github.com/allenai/scifact) was introduced by [Wadden et al. (2020)](https://aclanthology.org/2020.emnlp-main.609/). Its [schema](https://github.com/allenai/scifact/blob/master/doc/data.md) explains the structure of the dataset. The claims and annotations use the CC BY 4.0 license, while the S2ORC abstracts use the ODC-By 1.0 license. Additional information can be found in the [SciFact license](https://github.com/allenai/scifact/blob/master/LICENSE.md). Saved excerpts include the original paper IDs and titles.
 
-[MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) uses the Apache-2.0 license and was chosen because it is practical to run locally. Its earlier training included S2ORC-derived data, so it may have already encountered content from this corpus.
+I chose [MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) because it can run locally without requiring a large amount of computing power. The model uses the Apache-2.0 license. Since its training included data derived from S2ORC, it may have previously encountered some of the papers in this dataset.
 
-The 188 claims are a small selected group. These results do not show how the program handles claims without evidence annotations or when it should return no answer. The fixed corpus is mainly biomedical. It contains abstracts rather than full studies, so important information may be missing. A paper without an evidence annotation may still be useful. The keyword method uses basic word counts rather than BM25 or TF-IDF. Averaging chunks may also make specific evidence less clear in the final representation.
+One limitation of this project is that the evaluation only uses 188 claims containing evidence. Therefore, the results do not show how well the program handles claims without evidence or when it should return no results.
 
-[AI_USE.md](AI_USE.md) describes the AI assistance and my personal validation record under the [course AI policy](https://courseweb.site/dsa495-2026/syllabus.html#ai-policy).
+Additionally, most of the papers in the dataset are related to biomedical topics. The program only searches abstracts rather than full research papers, meaning some important information may be missing. Papers that are not marked as evidence may still contain useful information.
 
-The original experiment was completed on November 28, 2026. The current provenance records a reproduction after reporting cleanup, using previously known results without tuning. Original source and experiment records are retained privately.
+The keyword method uses basic word counts rather than more advanced methods such as BM25 or TF-IDF. Averaging embeddings from multiple chunks may also make it more difficult to capture specific information within an abstract.
+
+Overall, finding a research paper related to a scientific claim does not necessarily mean that the paper supports the claim. The purpose of this program is to make finding relevant research easier rather than determine whether a claim is true or false.
