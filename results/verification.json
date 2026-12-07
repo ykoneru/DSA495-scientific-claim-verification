@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "verified_at": "2026-12-06T23:15:10.670465+00:00",
+  "checks": [
+    "All per-claim metrics independently recalculated from original evidence IDs; aggregate means agree.",
+    "Both methods cover exactly the same 188 evidence-bearing claims; every ranking has five unique valid IDs in sorted order.",
+    "Untuned reproduction returned identical top-five IDs for all 376 method/claim pairs; scores agree within 1e-7.",
+    "Embedding dot products verified against sklearn cosine_similarity on normalized vectors.",
+    "Paired cluster bootstrap exactly reproduced with the recorded seed.",
+    "Changed claim annotations/cited IDs leave both text-only retriever scores unchanged.",
+    "PNG dimensions and SVG percentage labels match the saved figure-value table and metrics.",
+    "All three qualitative queries are absent from official splits; both methods run; snippets are original sentences and no stance labels are assigned.",
+    "Annotation lookup preserves the original human rationales for all 773 labeled claim/document pairs.",
+    "All four error-category examples use saved rankings and original sentences; category counts sum to 188."
+  ],
+  "visual_chart_review": "This script validates numbers and file properties; it does not assess visual appearance.",
+  "student_independent_review": "Not assessed by this automated check; see AI_USE.md.",
+  "source_sha256": {
+    "run_project.py": "48664c6af9a3ad80faec29a3aafbbb3838b6bc174ca99e07d272240fcfca2329",
+    "scisearch/__init__.py": "a9662d3241a188161324e4a9097e68105b9c3b3969bbc62a2246d9da86e78c29",
+    "scisearch/data.py": "db62722d18b64aa023942bae356afbf0999f285a4227fc7981241d900d277561",
+    "scisearch/evaluation.py": "42d98a47619cf5135bf4d476522ab3d8caf2fee46e0caa59566884ed785385ab",
+    "scisearch/reporting.py": "626ef6ec21be8b678e4ea1fa7160379447e34f4f236ad443a5ec33bd02752f09",
+    "scisearch/retrieval.py": "e15e1aa6a066d6d5c7639a73d035b4cc946179f8f668eca5321da8038de67c95"
+  },
+  "output_sha256": {
+    "results/development_metrics.csv": "9ecfa3cdf63771da8c1662814e007e18f7a26cb813adc70f1e413f8785cba3e2",
+    "results/development_per_claim.csv": "78afdb3777f65f78a6e7afcf99b5e789c75340ccc79dcaf189f76e48243fc6bf",
+    "results/error_analysis.md": "08064044c1ca34a0aa463d8bb8e3f7ff8b916c27643f53d63e955768c0aaaa9c",
+    "results/figure_values.csv": "e6c4f7e2c856df7acf9bf6076b13fe6accf1f42f2bce487b7af5ca69215558ba",
+    "results/metrics.csv": "540e079ae54f5a5230ccca7e36c24802163f7dcac09e1d3d83fd4d41043e9939",
+    "results/per_claim_results.csv": "55c678ada47168faca333d86d2a4bbd156942897700a72805556b2da400fd8cb",
+    "results/retrieval_comparison.png": "34960f9bf0d4f43c47e33b1a7ded8f7f515efab3f548174e2010f99e441345d3",
+    "results/retrieval_comparison.svg": "6c5b8db3cec921d716a2c1b01a9850cb50a049f528f71b41514e7a6d409d069e"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-12-06T23:14:52.648432+00:00",
+  "freeze_sha256": "b7c7d4e41f82fec81c715b584491f33d8aaa4d69e5d518e059f841d827ed10dc",
+  "source_sha256": {
+    "run_project.py": "48664c6af9a3ad80faec29a3aafbbb3838b6bc174ca99e07d272240fcfca2329",
+    "scisearch/__init__.py": "a9662d3241a188161324e4a9097e68105b9c3b3969bbc62a2246d9da86e78c29",
+    "scisearch/data.py": "db62722d18b64aa023942bae356afbf0999f285a4227fc7981241d900d277561",
+    "scisearch/evaluation.py": "42d98a47619cf5135bf4d476522ab3d8caf2fee46e0caa59566884ed785385ab",
+    "scisearch/reporting.py": "626ef6ec21be8b678e4ea1fa7160379447e34f4f236ad443a5ec33bd02752f09",
+    "scisearch/retrieval.py": "e15e1aa6a066d6d5c7639a73d035b4cc946179f8f668eca5321da8038de67c95"
+  },
+  "metrics_sha256": "540e079ae54f5a5230ccca7e36c24802163f7dcac09e1d3d83fd4d41043e9939",
+  "per_claim_sha256": "55c678ada47168faca333d86d2a4bbd156942897700a72805556b2da400fd8cb"
+}

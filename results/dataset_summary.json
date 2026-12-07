@@ -1,0 +1,86 @@
+{
+  "corpus_size": 5183,
+  "splits": {
+    "train": {
+      "claims": 809,
+      "unique_claim_texts": 807,
+      "evidence_bearing": 505,
+      "excluded_no_evidence": 304,
+      "multiple_evidence_documents": 37,
+      "evidence_document_links": 564
+    },
+    "dev": {
+      "claims": 300,
+      "unique_claim_texts": 300,
+      "evidence_bearing": 188,
+      "excluded_no_evidence": 112,
+      "multiple_evidence_documents": 10,
+      "evidence_document_links": 209
+    },
+    "test": {
+      "claims": 300,
+      "unique_claim_texts": 297
+    }
+  },
+  "total_claims": 1409,
+  "abstract_words": {
+    "min": 26,
+    "median": 192.0,
+    "mean": 201.81092031641907,
+    "p95": 341.0,
+    "max": 1524
+  },
+  "title_and_abstract_words": {
+    "min": 33,
+    "median": 204.0,
+    "mean": 214.6280146633224,
+    "p95": 356.0,
+    "max": 1541
+  },
+  "abstract_sentences": {
+    "min": 3,
+    "median": 8.0,
+    "mean": 8.865907775419641,
+    "p95": 15.0,
+    "max": 367
+  },
+  "duplicate_document_ids": 0,
+  "empty_titles": 0,
+  "empty_abstracts": 0,
+  "duplicate_document_texts": 0,
+  "exact_train_dev_text_overlap": 2,
+  "source": "https://github.com/allenai/scifact",
+  "claims_license": "CC BY 4.0",
+  "abstracts_license": "ODC-By 1.0",
+  "file_sha256": {
+    "claims_dev.jsonl": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+    "claims_test.jsonl": "558930d75215c73f84a28fe538307d6d397c9de1ec7239514cf45f80d75d2ca3",
+    "claims_train.jsonl": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+    "corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62"
+  },
+  "semantic_representation": {
+    "embedding_dimensions": 384,
+    "max_sequence_length": 256,
+    "title_and_abstract_tokens_with_specials": {
+      "min": 70,
+      "median": 316.0,
+      "mean": 337.1944819602547,
+      "p95": 567.8999999999996,
+      "max": 1939
+    },
+    "documents_exceeding_limit_without_chunking": 3681,
+    "total_chunks": 9632,
+    "chunks_per_document": {
+      "min": 1,
+      "median": 2.0,
+      "mean": 1.8583831757669302,
+      "p95": 3.0,
+      "max": 9
+    },
+    "maximum_actual_chunk_tokens": 256,
+    "truncated_chunks": 0,
+    "cache_key": "a12566c7601d86e7ad57bee19bd098f1148e1128264e8cb4ea62862273528b64",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "keyword_vocabulary_size": 35954
+}

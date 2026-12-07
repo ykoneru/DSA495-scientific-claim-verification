@@ -1,0 +1,775 @@
+{
+  "both_succeed": {
+    "claim_id": 42,
+    "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+    "gold_doc_ids": [
+      18174210
+    ],
+    "retrievals": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 18174210,
+          "title": "Increased Microerythrocyte Count in Homozygous α+-Thalassaemia Contributes to Protection against Severe Malarial Anaemia",
+          "score": 0.34881265226291563,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Individuals homozygous for alpha(+)-thalassaemia have microcytosis and an increased erythrocyte count.",
+              "cosine": 0.8029993772506714
+            },
+            {
+              "sentence_index": 10,
+              "text": "CONCLUSIONS The increased erythrocyte count and microcytosis in children homozygous for alpha(+)-thalassaemia may contribute substantially to their protection against SMA.",
+              "cosine": 0.70383220911026
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 22948960,
+          "title": "Direct visualization of the endomitotic cell cycle in living megakaryocytes: differential patterns in low and high ploidy cells.",
+          "score": 0.2914717005343561,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 6,
+              "text": "This is the first study to document chromosomal segregation patterns during endomitosis ex vivo and to indicate their potential differential regulation in low and high ploidy cells.",
+              "cosine": 0.2386571764945984
+            },
+            {
+              "sentence_index": 3,
+              "text": "Ex vivo time-lapse microscopy analysis indicated that chromosomal condensation occurs at early mitosis in all MKs.",
+              "cosine": 0.2101304978132248
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 12428137,
+          "title": "Mapping of a gene for severe pediatric gastroesophageal reflux to chromosome 13q14.",
+          "score": 0.2758966981418834,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "DESIGN A genome-wide scan of families affected by severe pediatric GER using polymorphic microsatellite markers spaced at an average of 8 centimorgans (cM), followed by haplotyping and by pairwise and multipoint linkage analyses.   \n",
+              "cosine": 0.25461864471435547
+            },
+            {
+              "sentence_index": 8,
+              "text": "A gene for severe pediatric GER was mapped to a 13-cM region on chromosome 13q between microsatellite markers D13S171 and D13S263.",
+              "cosine": 0.24470989406108856
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 74137632,
+          "title": "Rembrandt Scholz",
+          "score": 0.27313917630744833,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "In Lithuania, up to two-thirds of the gain in temporary life expectancy were attributable to falling mortality from ischaemic heart disease whereas medical care otherwise seems to have had a negative impact.",
+              "cosine": 0.24402032792568207
+            },
+            {
+              "sentence_index": 0,
+              "text": "This paper examines the potential impact of changes in medical care on changing population health in Lithuania, Hungary and Romania, with west Germany included for comparison.",
+              "cosine": 0.15081416070461273
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 14328288,
+          "title": "A family of phosphoinositide 3-kinases in Drosophila identifies a new mediator of signal transduction",
+          "score": 0.2684968789135333,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Additionally, a PI 3-kinase activity which generates phosphatidylinositol 3-phosphate has been shown to be required for protein trafficking in yeast.   \n",
+              "cosine": 0.09337135404348373
+            },
+            {
+              "sentence_index": 6,
+              "text": "CONCLUSIONS A family of PI 3-kinases in Drosophila, including a novel class represented by PI3K_68D, is described.",
+              "cosine": 0.0927300900220871
+            }
+          ]
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 40913091,
+          "title": "GENOTYPING OF THALASSEMIA IN MICROCYTIC HYPOCHROMIC ANEMIA PATIENTS FROM SOUTHWEST REGION OF IRAN",
+          "score": 0.750066339969635,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "Molecular genotyping of α -thalassemia and s-thalassemia help to diagnose unexplained microcytosis, and thus prevent unnecessary iron supplementation.",
+              "cosine": 0.7201641201972961
+            },
+            {
+              "sentence_index": 1,
+              "text": "Methodology: In total out of 850, 340 subjects with microcytic hypochromic anemia [MCV<80fl; MCH<27pg] from Southwest part of Iran, were studied in Research Center of Thalassemia and Hemoglobinopathies (RCTH) which is the only center working on hematology and oncology in Southwest (Khuzestan) region of Iran.",
+              "cosine": 0.6800915002822876
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 27889071,
+          "title": "Microcytosis, iron deficiency and thalassaemia in a multi-ethnic community: a pilot study.",
+          "score": 0.6702893972396851,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 5,
+              "text": "Among ethnic minorities, microcytosis was present in 35% of males (one tenth were iron-deficient), and 45% of females (less than half were iron-deficient): an exclusion diagnosis of \"probable alpha thalassaemia\" could be made in the remainder.",
+              "cosine": 0.6676265001296997
+            },
+            {
+              "sentence_index": 0,
+              "text": "The high prevalence of microcytosis (defined here as mean cell haemoglobin<27 pg) with no other abnormality is a principal cause of confusion in screening for haemoglobin disorders.",
+              "cosine": 0.4981657862663269
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 18174210,
+          "title": "Increased Microerythrocyte Count in Homozygous α+-Thalassaemia Contributes to Protection against Severe Malarial Anaemia",
+          "score": 0.6223279237747192,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Individuals homozygous for alpha(+)-thalassaemia have microcytosis and an increased erythrocyte count.",
+              "cosine": 0.8029993772506714
+            },
+            {
+              "sentence_index": 10,
+              "text": "CONCLUSIONS The increased erythrocyte count and microcytosis in children homozygous for alpha(+)-thalassaemia may contribute substantially to their protection against SMA.",
+              "cosine": 0.70383220911026
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 45218443,
+          "title": "Thalassemia and malaria: new insights into an old problem.",
+          "score": 0.5585700869560242,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 4,
+              "text": "Population and molecular genetic analysis of thalassemia variants, and microepidemiological studies of the relationship between alpha-thalassemia and malaria in the southwest Pacific, have provided unequivocal evidence for protection.",
+              "cosine": 0.5740634799003601
+            },
+            {
+              "sentence_index": 2,
+              "text": "Epidemiological studies undertaken in the 1950s on hemoglobin S in Africa provided support for the \"malaria hypothesis,\" but until recently it has proved extremely difficult to verify it for the thalassemias.",
+              "cosine": 0.48374518752098083
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 4449524,
+          "title": "Hemoglobin concentration in white, black, and Oriental children: is there a need for separate criteria in screening for anemia?",
+          "score": 0.5438728332519531,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 4,
+              "text": "The differences still averaged 0.5 g/dl (P less than 0.001) after exclusion of all those with abnormal hemoglobin by electrophoresis (Hgb S and C) and those whose mean corpuscular volume was more than 5% below the normal mean for age (to exclude iron deficiency or thalassemia minor).",
+              "cosine": 0.4691663980484009
+            },
+            {
+              "sentence_index": 1,
+              "text": "This difference could be a racial characteristic of blacks, or it might be due to a higher frequency of genetic traits such as thalassemia minor and hemoglobinopathies, or to environmental factors such as iron deficiency.",
+              "cosine": 0.46025821566581726
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic_only": {
+    "claim_id": 3,
+    "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+    "gold_doc_ids": [
+      14717500
+    ],
+    "retrievals": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 2739854,
+          "title": "Rare and common variants: twenty arguments",
+          "score": 0.4324614442506508,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Genome-wide association studies have greatly improved our understanding of the genetic basis of disease risk.",
+              "cosine": 0.5232476592063904
+            },
+            {
+              "sentence_index": 2,
+              "text": "Here I review 20 arguments for and against each of these models of the genetic basis of complex traits and conclude that both classes of effect can be readily reconciled.",
+              "cosine": 0.35079899430274963
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 23389795,
+          "title": "Common and rare variants in multifactorial susceptibility to common diseases",
+          "score": 0.3360298060207623,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "The identification of rare variants involves the careful selection of candidate genes to examine, the availability of highly efficient resequencing techniques and the appropriate assessment of the functional consequences of the implicated variant.",
+              "cosine": 0.6989743709564209
+            },
+            {
+              "sentence_index": 0,
+              "text": "Here, we give a historical overview of the search for genetic variants that influence the susceptibility of an individual to a chronic disease, from RA Fisher's seminal work to the current excitement of whole-genome association studies (WGAS).",
+              "cosine": 0.6097697019577026
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 3672261,
+          "title": "Natural variation in the parameters of innate immune cells is preferentially driven by genetic factors",
+          "score": 0.3266725820227505,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "Genome-wide association studies of 166 immunophenotypes identified 15 loci that showed enrichment for disease-associated variants.",
+              "cosine": 0.5878942608833313
+            },
+            {
+              "sentence_index": 1,
+              "text": "To identify the relative effects of environmental and genetic factors on variation in the parameters of innate and adaptive immune cells in homeostatic conditions, we combined standardized flow cytometry of blood leukocytes and genome-wide DNA genotyping of 1,000 healthy, unrelated people of Western European ancestry.",
+              "cosine": 0.34549397230148315
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 4695046,
+          "title": "Anxiety",
+          "score": 0.3204441362303958,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "Narrative overview of key design features and end points, together with a random effects quantitative synthesis of comparable studies.   \n",
+              "cosine": 0.24039584398269653
+            },
+            {
+              "sentence_index": 1,
+              "text": "DATA SOURCES Embase, Medline, PsycLIT, Cinahl, Cochrane Controlled Trials Register, and hand searches of key journals.   \n",
+              "cosine": 0.1916733682155609
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 18344910,
+          "title": "Thrombocytopenia as an Indicator of Malaria in Adult Population",
+          "score": 0.3086110710929424,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 6,
+              "text": "Of them 82 patients (68%) had falciparum malaria while 39 patients (32%) had vivax infection.",
+              "cosine": 0.13477662205696106
+            },
+            {
+              "sentence_index": 8,
+              "text": "The presence of thrombocytopenia may be a predictor of malaria in adult population.",
+              "cosine": 0.13140654563903809
+            }
+          ]
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 2739854,
+          "title": "Rare and common variants: twenty arguments",
+          "score": 0.6481198072433472,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Genome-wide association studies have greatly improved our understanding of the genetic basis of disease risk.",
+              "cosine": 0.5232476592063904
+            },
+            {
+              "sentence_index": 2,
+              "text": "Here I review 20 arguments for and against each of these models of the genetic basis of complex traits and conclude that both classes of effect can be readily reconciled.",
+              "cosine": 0.35079899430274963
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 23389795,
+          "title": "Common and rare variants in multifactorial susceptibility to common diseases",
+          "score": 0.6412214636802673,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "The identification of rare variants involves the careful selection of candidate genes to examine, the availability of highly efficient resequencing techniques and the appropriate assessment of the functional consequences of the implicated variant.",
+              "cosine": 0.6989743709564209
+            },
+            {
+              "sentence_index": 0,
+              "text": "Here, we give a historical overview of the search for genetic variants that influence the susceptibility of an individual to a chronic disease, from RA Fisher's seminal work to the current excitement of whole-genome association studies (WGAS).",
+              "cosine": 0.6097697019577026
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 4378885,
+          "title": "Understanding mechanisms underlying human gene expression variation with RNA sequencing",
+          "score": 0.6328657865524292,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 6,
+              "text": "Our results illustrate the power of high-throughput sequencing for the joint analysis of variation in transcription, splicing and allele-specific expression across individuals.",
+              "cosine": 0.6188293099403381
+            },
+            {
+              "sentence_index": 4,
+              "text": "Using the genotypes from the HapMap project, we identified more than a thousand genes at which genetic variation influences overall expression levels or splicing.",
+              "cosine": 0.5750437378883362
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 14717500,
+          "title": "Rare Variants Create Synthetic Genome-Wide Associations",
+          "score": 0.6194798946380615,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 7,
+              "text": "In conclusion, uncommon or rare genetic variants can easily create synthetic associations that are credited to common variants, and this possibility requires careful consideration in the interpretation and follow up of GWAS signals.",
+              "cosine": 0.6357020139694214
+            },
+            {
+              "sentence_index": 0,
+              "text": "Genome-wide association studies (GWAS) have now identified at least 2,000 common variants that appear associated with common diseases or related traits (http://www.genome.gov/gwastudies), hundreds of which have been convincingly replicated.",
+              "cosine": 0.6238597631454468
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 45200347,
+          "title": "Resequencing studies of nonmodel organisms using closely related reference genomes: optimal experimental designs and bioinformatics approaches for population genomics.",
+          "score": 0.60793536901474,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 8,
+              "text": "Studies without species-specific reference genome should thus aim for low read depth and avoid genotype calling whenever individual genotypes are not essential.",
+              "cosine": 0.540277898311615
+            },
+            {
+              "sentence_index": 6,
+              "text": "Genotype–haplotype calling returns more accurate estimates irrespective of the divergence to the reference genome, but requires moderate depth (8–20X).",
+              "cosine": 0.5398241281509399
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "keyword_only": {
+    "claim_id": 70,
+    "claim": "Activation of PPM1D suppresses p53 function.",
+    "gold_doc_ids": [
+      4414547,
+      5956380
+    ],
+    "retrievals": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 11903247,
+          "title": "Regulation of autophagy by cytoplasmic p53",
+          "score": 0.42521003213538067,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 5,
+              "text": "Inhibition of p53 degradation prevented the activation of autophagy in several cell lines, in response to several distinct stimuli.",
+              "cosine": 0.6162129044532776
+            },
+            {
+              "sentence_index": 1,
+              "text": "Here we show that deletion, depletion or inhibition of p53 can induce autophagy in human, mouse and nematode cells subjected to knockout, knockdown or pharmacological inhibition of p53.",
+              "cosine": 0.6121821403503418
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 35684881,
+          "title": "`Gain of function' phenotype of tumor-derived mutant p53 requires the oligomerization/nonsequence-specific nucleic acid-binding domain",
+          "score": 0.3997256295238347,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Tumor-derived p53 mutants can transcriptionally activate a number of promoters of genes involved in cellular proliferation.",
+              "cosine": 0.6525390148162842
+            },
+            {
+              "sentence_index": 7,
+              "text": "For the EGFR and MDR-1 promoters, all these mutants have significantly lower transactivation ability than intact p53-281G.",
+              "cosine": 0.6107816696166992
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 43880096,
+          "title": "Regulation of p53 in response to DNA damage",
+          "score": 0.39391929857916774,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 6,
+              "text": "Recent work has suggested that this regulation is brought about largely through DNA damage triggering a series of phosphorylation, de-phosphorylation and acetylation events on the p53 polypeptide.",
+              "cosine": 0.6634324789047241
+            },
+            {
+              "sentence_index": 4,
+              "text": "Activation of p53 in response to DNA damage is associated with a rapid increase in its levels and with an increased ability of p53 to bind DNA and mediate transcriptional activation.",
+              "cosine": 0.656135082244873
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 4389394,
+          "title": "Deubiquitination of p53 by HAUSP is an important pathway for p53 stabilization",
+          "score": 0.37436076904699817,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Stabilization of p53 is crucial for its tumour suppressor function.",
+              "cosine": 0.7064908146858215
+            },
+            {
+              "sentence_index": 0,
+              "text": "The p53 tumour suppressor is a short-lived protein that is maintained at low levels in normal cells by Mdm2-mediated ubiquitination and subsequent proteolysis.",
+              "cosine": 0.6788264513015747
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 5956380,
+          "title": "Exome sequencing identifies somatic gain-of-function PPM1D mutations in brainstem gliomas",
+          "score": 0.36791183185934573,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 5,
+              "text": "PPM1D mutations were mutually exclusive with TP53 mutations in BSG and attenuated p53 activation in vitro.",
+              "cosine": 0.796806275844574
+            },
+            {
+              "sentence_index": 3,
+              "text": "This study led to the discovery of tumor-specific mutations in PPM1D, encoding wild-type p53-induced protein phosphatase 1D (WIP1), in 37.5% of the BSGs that harbored hallmark H3F3A mutations encoding p.",
+              "cosine": 0.6607560515403748
+            }
+          ]
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 9483851,
+          "title": "Unravelling mechanisms of p53-mediated tumour suppression",
+          "score": 0.6814242601394653,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "p53 is a crucial tumour suppressor that responds to diverse stress signals by orchestrating specific cellular responses, including transient cell cycle arrest, cellular senescence and apoptosis, which are all processes associated with tumour suppression.",
+              "cosine": 0.7142868041992188
+            },
+            {
+              "sentence_index": 2,
+              "text": "In this Opinion article, we discuss the roles of classical p53 functions, as well as emerging p53-regulated processes, in tumour suppression.",
+              "cosine": 0.7012194991111755
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 43880096,
+          "title": "Regulation of p53 in response to DNA damage",
+          "score": 0.6581648588180542,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 6,
+              "text": "Recent work has suggested that this regulation is brought about largely through DNA damage triggering a series of phosphorylation, de-phosphorylation and acetylation events on the p53 polypeptide.",
+              "cosine": 0.6634324789047241
+            },
+            {
+              "sentence_index": 4,
+              "text": "Activation of p53 in response to DNA damage is associated with a rapid increase in its levels and with an increased ability of p53 to bind DNA and mediate transcriptional activation.",
+              "cosine": 0.656135082244873
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 4389394,
+          "title": "Deubiquitination of p53 by HAUSP is an important pathway for p53 stabilization",
+          "score": 0.6564061045646667,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Stabilization of p53 is crucial for its tumour suppressor function.",
+              "cosine": 0.7064908146858215
+            },
+            {
+              "sentence_index": 0,
+              "text": "The p53 tumour suppressor is a short-lived protein that is maintained at low levels in normal cells by Mdm2-mediated ubiquitination and subsequent proteolysis.",
+              "cosine": 0.6788264513015747
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 9169645,
+          "title": "Identification of a novel p53 functional domain that is necessary for mediating apoptosis.",
+          "score": 0.6331901550292969,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 4,
+              "text": "A more extensive deletion, which eliminates the N-terminal 63 amino acids, renders p53 completely inert in mediating apoptosis.",
+              "cosine": 0.6655634641647339
+            },
+            {
+              "sentence_index": 0,
+              "text": "The ability of p53 to induce apoptosis requires its sequence-specific DNA binding activity; however, the transactivation-deficient p53(Gln22-Ser23) can still induce apoptosis.",
+              "cosine": 0.6538242101669312
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 27949347,
+          "title": "Putting p53 in Context",
+          "score": 0.6293783783912659,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Functionally, p53 is activated by a host of stress stimuli and, in turn, governs an exquisitely complex anti-proliferative transcriptional program that touches upon a bewildering array of biological responses.",
+              "cosine": 0.6716134548187256
+            },
+            {
+              "sentence_index": 2,
+              "text": "Despite the many unveiled facets of the p53 network, a clear appreciation of how and in what contexts p53 exerts its diverse effects remains unclear.",
+              "cosine": 0.6359111070632935
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "both_fail": {
+    "claim_id": 133,
+    "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+    "gold_doc_ids": [
+      16280642
+    ],
+    "retrievals": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 12156187,
+          "title": "Rapid induction of Alternative Lengthening of Telomeres by depletion of the histone chaperone ASF1",
+          "score": 0.6119823659316085,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "The induction of ALT characteristics in this setting led to the simultaneous suppression of telomerase.",
+              "cosine": 0.22933006286621094
+            },
+            {
+              "sentence_index": 4,
+              "text": "We determined that ALT induction is positively regulated by the proteins RAD17 and BLM and negatively regulated by EXO1 and DNA2.",
+              "cosine": 0.1926197111606598
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 35321950,
+          "title": "Staphylococcus aureus and Candida albicans infection (animal experiments).",
+          "score": 0.6031275096145354,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "Furthermore, these observations also demonstrate the importance of controlling the bacterial flora of mice for pure mycological studies.",
+              "cosine": 0.16651684045791626
+            },
+            {
+              "sentence_index": 2,
+              "text": "In view of the facts that the proteolytic end-products of C. albicans can offer a good substratum for the growth of S. aureus and the latter may be isolated from the intestinal tract of apparently healthy mice, possibly as a constituent of the transient microflora, the co-existence of these two important aetiologic agents of endogenous infections as encountered during this study appears to be of great clinical interest.",
+              "cosine": 0.06629560887813568
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 27789588,
+          "title": "Pathogenesis of diseases associated with antineutrophil cytoplasm autoantibodies.",
+          "score": 0.5990780916877585,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "In the present review, we first focus on the mechanisms triggering the development of ANCA, including the potential role of microbial superantigens and the possible defect(s) in the progression of apoptosis or in the removal of apoptotic cells.",
+              "cosine": 0.24442031979560852
+            },
+            {
+              "sentence_index": 4,
+              "text": "Mechanisms of neutrophil activation by ANCA include the engagement of Fcgamma receptors, the possible mechanisms of neutrophil-mediated tissue damage, and the neutrophil-endothelial interaction.",
+              "cosine": 0.18032971024513245
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 4662264,
+          "title": "Activation of the estrogen receptor through phosphorylation by mitogen-activated protein kinase.",
+          "score": 0.5982223315874499,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "This Ser118 is phosphorylated by mitogen-activated protein kinase (MAPK) in vitro and in cells treated with epidermal growth factor (EGF) and insulin-like growth factor (IGF) in vivo.",
+              "cosine": 0.3317454755306244
+            },
+            {
+              "sentence_index": 3,
+              "text": "Thus, the activity of the amino-terminal AF-1 of the ER is modulated by the phosphorylation of Ser118 through the Ras-MAPK cascade of the growth factor signaling pathways.",
+              "cosine": 0.32471489906311035
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 24387017,
+          "title": "Notch promotes survival of pre–T cells at the β-selection checkpoint by regulating cellular metabolism",
+          "score": 0.5923832347498851,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "Furthermore, the trophic effects of Notch signaling were mediated by the pathway of phosphatidylinositol-3-OH kinase and the kinase Akt, such that expression of active Atk overcame the requirement for Notch in β-selection.",
+              "cosine": 0.40929538011550903
+            },
+            {
+              "sentence_index": 7,
+              "text": "In the fourth sentence of the second paragraph of the introduction, the name of the second kinase mentioned, \"PI(3)K-dependent kinase 1,\" was incorrect; this should read \"phosphoinositide-dependent kinase 1.",
+              "cosine": 0.4051063060760498
+            }
+          ]
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 86694016,
+          "title": "Molecular mechanisms of invadopodium formation: the role of the N-WASP–Arp2/3 complex pathway and cofilin",
+          "score": 0.6024240851402283,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 7,
+              "text": "These results indicate that EGF receptor signaling regulates invadopodium formation through the N-WASP–Arp2/3 pathway and cofilin is necessary for the stabilization and maturation of invadopodia.",
+              "cosine": 0.6260420083999634
+            },
+            {
+              "sentence_index": 4,
+              "text": "Time-lapse analysis revealed that invadopodia are formed de novo at the cell periphery and their lifetime varies from minutes to several hours.",
+              "cosine": 0.5896631479263306
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "doc_id": 12640810,
+          "title": "Cortactin regulates cofilin and N-WASp activities to control the stages of invadopodium assembly and maturation",
+          "score": 0.5868096351623535,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "We have dissected the stages of invadopodium assembly and maturation and show that invadopodia use cortactin phosphorylation as a master switch during these processes.",
+              "cosine": 0.696247935295105
+            },
+            {
+              "sentence_index": 1,
+              "text": "The mechanisms regulating invadopodium assembly and maturation are not understood.",
+              "cosine": 0.6742180585861206
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "doc_id": 22025252,
+          "title": "Changes in the levels of inositol phosphates after agonist-dependent hydrolysis of membrane phosphoinositides.",
+          "score": 0.5265360474586487,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 12,
+              "text": "The absence of inositol 1:2-cyclic phosphate could indicate that, at very short times after stimulation, phosphatidylinositol is not catabolized by its specific phosphodiesterase, or that any cyclic derivative liberated is rapidly hydrolysed by inositol 1:2-cyclic phosphate 2-phosphohydrolase.",
+              "cosine": 0.5435253381729126
+            },
+            {
+              "sentence_index": 11,
+              "text": "These results suggest that the earliest event in the stimulus-response pathway is the hydrolysis of polyphosphoinositides by a phosphodiesterase to yield inositol 1,4,5-trisphosphate and inositol 1,4-bisphosphate, which are subsequently hydrolysed to inositol 1-phosphate and inositol.",
+              "cosine": 0.5410681962966919
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "doc_id": 6969753,
+          "title": "Dynamic interactions of cortactin and membrane type 1 matrix metalloproteinase at invadopodia: defining the stages of invadopodia formation and function.",
+          "score": 0.5102497339248657,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "Little is known about the formation, function, and regulation of invadopodia.",
+              "cosine": 0.6566349267959595
+            },
+            {
+              "sentence_index": 3,
+              "text": "Here, we show that invadopodia have two distinct aspects: (a) structural for organizing the cellular actin cytoskeleton to form membrane protrusions and (b) functional for using proteolytic enzyme(s) for ECM degradation.",
+              "cosine": 0.5587515234947205
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "doc_id": 17934082,
+          "title": "Membrane lipids in invadopodia and podosomes: Key structures for cancer invasion and metastasis",
+          "score": 0.5064418911933899,
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 4,
+              "text": "However, it remains largely unknown how these components are assembled into invadopodia/podosomes and how the assembly process is spatially and temporally regulated.",
+              "cosine": 0.5971717238426208
+            },
+            {
+              "sentence_index": 5,
+              "text": "This review will summarize recent progress on the molecular mechanisms of invadopodia/podosome formation, with strong emphasis on the roles of lipid rafts and phosphoinositides.",
+              "cosine": 0.5964242219924927
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

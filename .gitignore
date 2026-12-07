@@ -1,0 +1,30 @@
+# Local assets, environments, and caches
+/data/
+/models/
+/.project-venv/
+/.venv/
+/venv/
+/.runtime/
+/.cache/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+
+# Private course/development records
+/materials/
+/DEVELOPMENT_LOG.md
+/PROJECT_CONTEXT.md
+/STUDY_GUIDE.md
+/results/*.log
+/results/cli_example.json
+/results/professor_response.md
+/results/example_output.md
+
+# Preserved reruns, local credentials, and editor state
+/results_original/
+/results_reference/
+/.env
+/.env.*
+/.vscode/
+/.idea/

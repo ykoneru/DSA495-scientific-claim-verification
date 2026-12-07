@@ -1,0 +1,635 @@
+[
+  {
+    "claim": "Vitamin D supplementation reduces the risk of respiratory infections.",
+    "exact_matches": [],
+    "casefold_matches": [],
+    "methods": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 23267371,
+          "title": "Vitamin D: The \"sunshine\" vitamin.",
+          "score": 0.5082937862097225,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "A meta-analysis published in 2007 showed that vitamin D supplementation was associated with significantly reduced mortality.",
+              "cosine": 0.6975758075714111
+            },
+            {
+              "sentence_index": 4,
+              "text": "Current studies suggest that we may need more vitamin D than presently recommended to prevent chronic disease.",
+              "cosine": 0.6963794231414795
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 12074066,
+          "title": "Vitamin D and prevention of colorectal cancer.",
+          "score": 0.46430220968074476,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 4,
+              "text": "CONCLUSIONS Intake of 1000IU/day of Vitamin D, half the safe upper intake established by the National Academy of Sciences, was associated with 50% lower risk.",
+              "cosine": 0.6209241151809692
+            },
+            {
+              "sentence_index": 6,
+              "text": "Prompt public health action is needed to increase intake of Vitamin D(3) to 1000IU/day, and to raise 25-hydroxyvitamin D by encouraging a modest duration of sunlight exposure.",
+              "cosine": 0.5395971536636353
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 30720103,
+          "title": "Vitamin D status: measurement, interpretation, and clinical application.",
+          "score": 0.4582144993568458,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Vitamin D, the sunshine vitamin, is now recognized not only for its importance in promoting bone health in children and adults but also for other health benefits, including reducing the risk of chronic diseases such as autoimmune diseases, common cancer, and cardiovascular disease.",
+              "cosine": 0.6014456152915955
+            },
+            {
+              "sentence_index": 6,
+              "text": "The goal should be to maintain both children and adults at a level >30 ng/mL to take full advantage of all the health benefits that vitamin D provides.",
+              "cosine": 0.5619924068450928
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 36960449,
+          "title": "Estimation of the dietary requirement for vitamin D in healthy adults.",
+          "score": 0.45163875217714483,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "BACKGROUND Knowledge gaps have contributed to considerable variation among international dietary recommendations for vitamin D.   OBJECTIVE We aimed to establish the distribution of dietary vitamin D required to maintain serum 25-hydroxyvitamin D [25(OH)D] concentrations above several proposed cutoffs (ie, 25, 37.5, 50, and 80 nmol/L) during wintertime after adjustment for the effect of summer sunshine exposure and diet.   \n",
+              "cosine": 0.5593104958534241
+            },
+            {
+              "sentence_index": 1,
+              "text": "DESIGN A randomized, placebo-controlled, double-blind 22-wk intervention study was conducted in men and women aged 20-40 y (n = 238) by using different supplemental doses (0, 5, 10, and 15 microg/d) of vitamin D(3) throughout the winter.",
+              "cosine": 0.5553337335586548
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 275294,
+          "title": "Environmental factors that influence the cutaneous production of vitamin D",
+          "score": 0.4414147946478204,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 9,
+              "text": "Vitamin D insufficiency and deficiency can be prevented by encouraging responsible exposure to sunlight and/or consumption of a multivitamin tablet that contains 10 micrograms (400 IU) vitamin D.",
+              "cosine": 0.6415706872940063
+            },
+            {
+              "sentence_index": 8,
+              "text": "Vitamin D insufficiency and deficiency exacerbate osteoporosis, cause osteomalacia, and increase the risk of skeletal fractures.",
+              "cosine": 0.567482054233551
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 23267371,
+          "title": "Vitamin D: The \"sunshine\" vitamin.",
+          "score": 0.670613169670105,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "A meta-analysis published in 2007 showed that vitamin D supplementation was associated with significantly reduced mortality.",
+              "cosine": 0.6975758075714111
+            },
+            {
+              "sentence_index": 4,
+              "text": "Current studies suggest that we may need more vitamin D than presently recommended to prevent chronic disease.",
+              "cosine": 0.6963794231414795
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 30720103,
+          "title": "Vitamin D status: measurement, interpretation, and clinical application.",
+          "score": 0.5573241114616394,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Vitamin D, the sunshine vitamin, is now recognized not only for its importance in promoting bone health in children and adults but also for other health benefits, including reducing the risk of chronic diseases such as autoimmune diseases, common cancer, and cardiovascular disease.",
+              "cosine": 0.6014456152915955
+            },
+            {
+              "sentence_index": 6,
+              "text": "The goal should be to maintain both children and adults at a level >30 ng/mL to take full advantage of all the health benefits that vitamin D provides.",
+              "cosine": 0.5619924068450928
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 8856690,
+          "title": "Molecular Mechanisms of Vitamin D Action",
+          "score": 0.5502179861068726,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "The hormonal metabolite of vitamin D, 1α,25-dihydroxyvitamin D3 (1,25D), initiates biological responses via binding to the vitamin D receptor (VDR).",
+              "cosine": 0.5172001719474792
+            },
+            {
+              "sentence_index": 3,
+              "text": "Thus, vitamin D action in a particular cell depends upon the metabolic production or delivery of sufficient concentrations of the 1,25D ligand, expression of adequate VDR and RXR coreceptor proteins, and cell-specific programming of transcriptional responses to regulate select genes that encode proteins that function in mediating the effects of vitamin D. For example, 1,25D induces RANKL, SPP1 (osteopontin), and BGP (osteocalcin) to govern bone mineral remodeling; TRPV6, CaBP9k, and claudin 2 to promote intestinal calcium absorption; and TRPV5, klotho, and Npt2c to regulate renal calcium and phosphate reabsorption.",
+              "cosine": 0.49250274896621704
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 36960449,
+          "title": "Estimation of the dietary requirement for vitamin D in healthy adults.",
+          "score": 0.5420950651168823,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "BACKGROUND Knowledge gaps have contributed to considerable variation among international dietary recommendations for vitamin D.   OBJECTIVE We aimed to establish the distribution of dietary vitamin D required to maintain serum 25-hydroxyvitamin D [25(OH)D] concentrations above several proposed cutoffs (ie, 25, 37.5, 50, and 80 nmol/L) during wintertime after adjustment for the effect of summer sunshine exposure and diet.   \n",
+              "cosine": 0.5593104958534241
+            },
+            {
+              "sentence_index": 1,
+              "text": "DESIGN A randomized, placebo-controlled, double-blind 22-wk intervention study was conducted in men and women aged 20-40 y (n = 238) by using different supplemental doses (0, 5, 10, and 15 microg/d) of vitamin D(3) throughout the winter.",
+              "cosine": 0.5553337335586548
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 4462079,
+          "title": "Estimation of optimal serum concentrations of 25-hydroxyvitamin D for multiple health outcomes.",
+          "score": 0.5384979248046875,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "Recent evidence suggests that vitamin D intakes above current recommendations may be associated with better health outcomes.",
+              "cosine": 0.6583713889122009
+            },
+            {
+              "sentence_index": 6,
+              "text": "An intake for all adults of > or =1000 IU (25 microg) [DOSAGE ERROR CORRECTED] vitamin D (cholecalciferol)/d is needed to bring vitamin D concentrations in no less than 50% of the population up to 75 nmol/L. The implications of higher doses for the entire adult population should be addressed in future studies.",
+              "cosine": 0.5527316331863403
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ]
+    }
+  },
+  {
+    "claim": "Getting enough sleep improves concentration and focus throughout the day.",
+    "exact_matches": [],
+    "casefold_matches": [],
+    "methods": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 20602517,
+          "title": "Melatonin and the circadian regulation of sleep initiation, consolidation, structure, and the sleep EEG.",
+          "score": 0.40055671564867507,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "Administration of melatonin during the day increases daytime sleep propensity as indexed by both the latency to sleep onset and sleep consolidation.",
+              "cosine": 0.5440442562103271
+            },
+            {
+              "sentence_index": 4,
+              "text": "Administration of higher doses of melatonin (5 mg or more) prior to nocturnal sleep results in an increase in rapid eye movement (REM) sleep.",
+              "cosine": 0.4777906835079193
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 31554917,
+          "title": "A clinical approach to circadian rhythm sleep disorders.",
+          "score": 0.3928619013167358,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 5,
+              "text": "Interventions include sleep hygiene education, timed exposure to bright light as well as avoidance of bright light at the wrong time of the day and pharmacologic approaches, such as melatonin.",
+              "cosine": 0.5110663771629333
+            },
+            {
+              "sentence_index": 1,
+              "text": "In addition to physiological and environmental factors, maladaptive behaviors often play an important role in the development of many of the circadian rhythm sleep disorders.",
+              "cosine": 0.46431633830070496
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 35521287,
+          "title": "Cardiorespiratory adaptation during sleep in infants and children.",
+          "score": 0.3553625714981585,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 5,
+              "text": "From term to six months of age, the proportion of REM sleep decreases.",
+              "cosine": 0.4484242796897888
+            },
+            {
+              "sentence_index": 7,
+              "text": "Awareness of these developmental changes in sleep patterns is important for clinicians dealing with problems such as apparent life-threatening events (ALTE), sudden infant death syndrome (SIDS), and/or cardiorespiratory responses to respiratory disorders.",
+              "cosine": 0.40649622678756714
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 11913139,
+          "title": "The Neurobiology of Sleep: Genetics, cellular physiology and subcortical networks",
+          "score": 0.3518311615539607,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "Circadian information is integrated with information on homeostatic sleep need in nuclei of the anterior hypothalamus.",
+              "cosine": 0.4129578769207001
+            },
+            {
+              "sentence_index": 4,
+              "text": "During sleep, an ultradian oscillator in the mesopontine junction controls the regular alternation of rapid eye movement (REM) and non-REM sleep.",
+              "cosine": 0.3868313431739807
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 8868863,
+          "title": "Interactions between sleep, circadian function, and glucose metabolism: implications for risk and severity of diabetes.",
+          "score": 0.3392658089675974,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 7,
+              "text": "The purpose of this review is to provide an update on the current state of knowledge linking sleep disturbances, circadian dysfunction, and glucose metabolism.",
+              "cosine": 0.4652302861213684
+            },
+            {
+              "sentence_index": 0,
+              "text": "Sleep disturbances, including sleep insufficiency and sleep fragmentation, have been linked to abnormal glucose metabolism and increased diabetes risk.",
+              "cosine": 0.41821521520614624
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 17973630,
+          "title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial.",
+          "score": 0.5270395278930664,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 13,
+              "text": "Formalized mindfulness-based interventions have clinical importance by possibly serving to remediate sleep problems among older adults in the short term, and this effect appears to carry over into reducing sleep-related daytime impairment that has implications for quality of life.   \n",
+              "cosine": 0.49752306938171387
+            },
+            {
+              "sentence_index": 6,
+              "text": "Secondary outcomes pertained to sleep-related daytime impairment and included validated measures of insomnia symptoms, depression, anxiety, stress, and fatigue, as well as inflammatory signaling via nuclear factor (NF)-κB.   RESULTS Using an intent-to-treat analysis, participants in the MAPs group showed significant improvement relative to those in the SHE group on the PSQI.",
+              "cosine": 0.49211326241493225
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 20602517,
+          "title": "Melatonin and the circadian regulation of sleep initiation, consolidation, structure, and the sleep EEG.",
+          "score": 0.4629198908805847,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "Administration of melatonin during the day increases daytime sleep propensity as indexed by both the latency to sleep onset and sleep consolidation.",
+              "cosine": 0.5440442562103271
+            },
+            {
+              "sentence_index": 4,
+              "text": "Administration of higher doses of melatonin (5 mg or more) prior to nocturnal sleep results in an increase in rapid eye movement (REM) sleep.",
+              "cosine": 0.4777906835079193
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 2475059,
+          "title": "Once-a-day Concerta methylphenidate versus three-times-daily methylphenidate in laboratory and natural settings.",
+          "score": 0.4054245054721832,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 24,
+              "text": "In children's regular school settings, both medications improved behavior as measured by teacher ratings and individualized target behaviors (the DRC); these effects were seen into the evening as measured by parent ratings.",
+              "cosine": 0.3473278284072876
+            },
+            {
+              "sentence_index": 22,
+              "text": "Reports of adverse events, sleep quality, and appetite were collected.   \n",
+              "cosine": 0.3470606803894043
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 5912283,
+          "title": "Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults: a randomized controlled trial.",
+          "score": 0.38349348306655884,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "Participants in the CBT group spent much more time in slow-wave sleep (stages 3 and 4) compared with those in other groups, and spent less time awake during the night.",
+              "cosine": 0.45946362614631653
+            },
+            {
+              "sentence_index": 9,
+              "text": "Participants receiving CBT improved their sleep efficiency from 81.4% at pretreatment to 90.1% at 6-month follow-up compared with a decrease from 82.3% to 81.9% in the zopiclone group.",
+              "cosine": 0.45184436440467834
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 11913139,
+          "title": "The Neurobiology of Sleep: Genetics, cellular physiology and subcortical networks",
+          "score": 0.38221102952957153,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 2,
+              "text": "Circadian information is integrated with information on homeostatic sleep need in nuclei of the anterior hypothalamus.",
+              "cosine": 0.4129578769207001
+            },
+            {
+              "sentence_index": 4,
+              "text": "During sleep, an ultradian oscillator in the mesopontine junction controls the regular alternation of rapid eye movement (REM) and non-REM sleep.",
+              "cosine": 0.3868313431739807
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ]
+    }
+  },
+  {
+    "claim": "Regular physical activity improves cardiovascular health.",
+    "exact_matches": [],
+    "casefold_matches": [],
+    "methods": {
+      "keyword": [
+        {
+          "rank": 1,
+          "doc_id": 13083189,
+          "title": "Determinants of adolescent physical activity and inactivity patterns.",
+          "score": 0.24850924937995394,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 13,
+              "text": "High family income was associated with increased moderate to vigorous physical activity (AOR: 1.43; CI: 1.22-1.67) and decreased inactivity (AOR:.70; CI:.59-.82).",
+              "cosine": 0.5351043939590454
+            },
+            {
+              "sentence_index": 9,
+              "text": "RESULTS Moderate to vigorous physical activity was lower and inactivity higher for non-Hispanic black and Hispanic adolescents.",
+              "cosine": 0.5330141186714172
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 6647414,
+          "title": "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship.",
+          "score": 0.24419291796937648,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 8,
+              "text": "EXPOSURES Leisure time moderate- to vigorous-intensity physical activity.   \n",
+              "cosine": 0.6195891499519348
+            },
+            {
+              "sentence_index": 16,
+              "text": "In regard to mortality, health care professionals should encourage inactive adults to perform leisure time physical activity and do not need to discourage adults who already participate in high-activity levels.",
+              "cosine": 0.5980744361877441
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 26107000,
+          "title": "Extrapulmonary effects of chronic obstructive pulmonary disease on physical activity: a cross-sectional study.",
+          "score": 0.23395480008935166,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 8,
+              "text": "CONCLUSIONS Higher values of systemic inflammation and left cardiac dysfunction are associated with reduced physical activity in patients with COPD.",
+              "cosine": 0.5873310565948486
+            },
+            {
+              "sentence_index": 0,
+              "text": "RATIONALE Physical activity is reduced in patients with chronic obstructive pulmonary disease (COPD).",
+              "cosine": 0.5652292966842651
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 10010651,
+          "title": "Nutrition and physical activity guidelines for cancer survivors.",
+          "score": 0.23057339665182852,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 3,
+              "text": "The report discusses nutrition and physical activity guidelines during the continuum of cancer care, briefly highlighting important issues during cancer treatment and for patients with advanced cancer, but focusing largely on the needs of the population of individuals who are disease free or who have stable disease following their recovery from treatment.",
+              "cosine": 0.42349687218666077
+            },
+            {
+              "sentence_index": 1,
+              "text": "To address these concerns, the American Cancer Society (ACS) convened a group of experts in nutrition, physical activity, and cancer survivorship to evaluate the scientific evidence and best clinical practices related to optimal nutrition and physical activity after the diagnosis of cancer.",
+              "cosine": 0.4092403054237366
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 4463588,
+          "title": "Effects of exercise intensity on cardiovascular fitness, total body composition, and visceral adiposity of obese adolescents.",
+          "score": 0.2057377999494559,
+          "method": "keyword",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "BACKGROUND Little is known about how the intensity of exercise influences cardiovascular fitness and body composition, especially in obese adolescents.   \n",
+              "cosine": 0.6036820411682129
+            },
+            {
+              "sentence_index": 9,
+              "text": "CONCLUSIONS The cardiovascular fitness of obese adolescents was significantly improved by physical training, especially high-intensity physical training.",
+              "cosine": 0.5733126401901245
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ],
+      "semantic": [
+        {
+          "rank": 1,
+          "doc_id": 752423,
+          "title": "Aging, habitual exercise, and dynamic arterial compliance.",
+          "score": 0.6171520948410034,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 11,
+              "text": "This may be one mechanism by which habitual exercise lowers the risk of cardiovascular disease in this population.",
+              "cosine": 0.7420104742050171
+            },
+            {
+              "sentence_index": 8,
+              "text": "Regular exercise increased central arterial compliance (P:<0.01) to levels similar to those of the middle-aged and older endurance-trained men.",
+              "cosine": 0.6086031198501587
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 2,
+          "doc_id": 12205576,
+          "title": "Physical activity at 36 years: patterns and childhood predictors in a longitudinal study.",
+          "score": 0.6143506765365601,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 10,
+              "text": "CONCLUSIONS Studies that examine the relationship between physical activity and chronic disease should consider a broad range of pursuits rather than extrapolating from only one area of physical activity, and in their explanations should take account of the possible role of childhood characteristics.",
+              "cosine": 0.5869622230529785
+            },
+            {
+              "sentence_index": 11,
+              "text": "The findings suggest the importance of developing skills and habits in childhood as well as of encouraging healthier exercise habits in adults who may have had few opportunities or low motivation previously.",
+              "cosine": 0.5707523226737976
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 3,
+          "doc_id": 53779698,
+          "title": "Exercise as a therapeutic approach to improve blood pressure in patients with peripheral arterial disease: current literature and future directions.",
+          "score": 0.595716655254364,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 1,
+              "text": "Although exercise has been a cornerstone for clinical treatment to improve walking capacity in patients with symptomatic PAD, its effects on cardiovascular parameters have been poorly explored.",
+              "cosine": 0.5790451765060425
+            },
+            {
+              "sentence_index": 3,
+              "text": "Expert commentary: In patients with symptomatic PAD, exercise promotes acute and chronic reductions in blood pressure.",
+              "cosine": 0.5609112977981567
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 4,
+          "doc_id": 6647414,
+          "title": "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship.",
+          "score": 0.5906895399093628,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 8,
+              "text": "EXPOSURES Leisure time moderate- to vigorous-intensity physical activity.   \n",
+              "cosine": 0.6195891499519348
+            },
+            {
+              "sentence_index": 16,
+              "text": "In regard to mortality, health care professionals should encourage inactive adults to perform leisure time physical activity and do not need to discourage adults who already participate in high-activity levels.",
+              "cosine": 0.5980744361877441
+            }
+          ],
+          "existing_human_annotations": []
+        },
+        {
+          "rank": 5,
+          "doc_id": 4463588,
+          "title": "Effects of exercise intensity on cardiovascular fitness, total body composition, and visceral adiposity of obese adolescents.",
+          "score": 0.5679430365562439,
+          "method": "semantic",
+          "relevance_sentences_not_verified_evidence": [
+            {
+              "sentence_index": 0,
+              "text": "BACKGROUND Little is known about how the intensity of exercise influences cardiovascular fitness and body composition, especially in obese adolescents.   \n",
+              "cosine": 0.6036820411682129
+            },
+            {
+              "sentence_index": 9,
+              "text": "CONCLUSIONS The cardiovascular fitness of obese adolescents was significantly improved by physical training, especially high-intensity physical training.",
+              "cosine": 0.5733126401901245
+            }
+          ],
+          "existing_human_annotations": []
+        }
+      ]
+    }
+  }
+]
